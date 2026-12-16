@@ -1,0 +1,8 @@
+{
+  "name": "leslitoo-skills",
+  "description": "Skills pessoais do Leslitoo. Cada nova skill entra como uma pasta em skills/.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Leslitoo"
+  }
+}

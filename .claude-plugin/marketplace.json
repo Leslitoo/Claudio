@@ -1,0 +1,14 @@
+{
+  "name": "leslitoo-extensoes",
+  "description": "Extensoes pessoais do Leslitoo para o Claude: skills e plugins.",
+  "owner": {
+    "name": "Leslitoo"
+  },
+  "plugins": [
+    {
+      "name": "leslitoo-skills",
+      "source": "./plugins/leslitoo-skills",
+      "description": "Skills pessoais do Leslitoo. Cada nova skill entra como uma pasta em skills/."
+    }
+  ]
+}
